@@ -138,3 +138,7 @@ public class ExampleMod implements ModInitializer {
     }
 }
 ```
+
+## Final result
+
+![Picture of the final result](https://github.com/RedGrapefruit09/ItemNBT/raw/v2.x/content/adding_simple_data.png)
