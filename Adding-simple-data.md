@@ -41,4 +41,39 @@ Some of these are advanced, so we'll only touch registering and the simple `get`
 
 Now, let's code our concept into reality!
 
-TBD
+#### CounterItemData
+
+```java
+// This is our ItemData, instances of which will be attached to stacks with CounterItems
+public class CounterItemData implements ItemData {
+    private int counter; // the actual counter property that we'll serialize and use
+    
+    public CounterItemData() { // this constructor will be called to create an instance for each stack
+        // typically, you should set your properties to their default values in this constructor
+        // later, these default values will be changed to what's stored on the disk
+        counter = 0; 
+    }
+    
+    @Override
+    public void readNbt(@NotNull Item item, @NotNull ItemStack stack, @NotNull NbtCompound nbt) {
+        // here, we're reading the value of counter from an NBT compound, which is stored on the disk
+        counter = nbt.getInt("Counter"); // give your properties unique keys, under which they'll be stored in NBT
+    }
+
+    @Override
+    public void writeNbt(@NotNull Item item, @NotNull ItemStack stack, @NotNull NbtCompound nbt) {
+        // this is the opposite of the readNbt method, where we're writing the value of counter to the disk
+        nbt.putInt("Counter", counter);
+    }
+
+    // Getters & setters
+    
+    public int getCounter() {
+        return counter;
+    }
+
+    public void setCounter(int counter) {
+        this.counter = counter;
+    }
+}
+```
