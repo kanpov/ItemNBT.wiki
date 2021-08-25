@@ -141,4 +141,9 @@ public class ExampleMod implements ModInitializer {
 
 ## Final result
 
+This is what you should see in-game now:
+
 ![Picture of the final result](https://github.com/RedGrapefruit09/ItemNBT/raw/v2.x/content/adding_simple_data.png)
+
+The counter is incremented, displayed, and, most importantly, **serialized!**.\
+Try to log out and then log back in, and you'll see that the value won't reset!
