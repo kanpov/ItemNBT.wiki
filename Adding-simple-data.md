@@ -117,3 +117,24 @@ public class CounterItem extends Item {
     }
 }
 ```
+
+#### Entrypoint
+
+```java
+public class ExampleMod implements ModInitializer {
+    // ItemData should be registered at static initialization using ItemDataManager.register
+    static {
+        // the preferred way to create factories is via constructor references (e.g. MyClass::new)
+        ItemDataManager.register(CounterItemData.CLASSIFIER, CounterItemData::new);
+    }
+    
+    // create an instance of our item
+    public static final CounterItem COUNTER_ITEM = new CounterItem(new Item.Settings().group(ItemGroup.MISC));
+    
+    @Override
+    public void onInitialize() {
+        // register the item itself using the vanilla registries
+        Registry.register(Registry.ITEM, new Identifier("example_mod", "counter_item"), COUNTER_ITEM);
+    }
+}
+```
