@@ -77,3 +77,43 @@ public class CounterItemData implements ItemData {
     }
 }
 ```
+
+#### CounterItem
+
+```java
+// this is our item, which will increment the counter property every tick and display it in the tooltip
+public class CounterItem extends Item {
+    public CounterItem(Settings settings) { // the constructor can be left as-is
+        super(settings);
+    }
+
+    // in this method, we'll search for the CounterItemData instance linked to this item's stack
+    private CounterItemData getData(ItemStack stack) {
+        // perform a simple search using ItemDataManager.get
+        ItemData unchecked = ItemDataManager.get(stack, CounterItemData.CLASSIFIER);
+        // check for null (it will be null if nothing was found)
+        Objects.requireNonNull(unchecked, "Search failed. The result is null");
+        // now, cast the result to CounterItemData (this isn't done automatically to prevent magic unchecked casts)
+        return (CounterItemData) unchecked;
+    }
+
+    // inventoryTick is called every Minecraft tick the item is stored in a player's inventory
+    // here, we'll increment the value of the counter property
+    @Override
+    public void inventoryTick(ItemStack stack, World world, Entity entity, int slot, boolean selected) {
+        super.inventoryTick(stack, world, entity, slot, selected);
+        // fetch the CounterItemData instance and increment the counter property
+        CounterItemData data = getData(stack); // try to minimize the amount of searches to increase performance.
+        data.setCounter(data.getCounter() + 1);
+    }
+
+    // appendTooltip builds the item's tooltip
+    // here, we'll add the value of the counter property to be displayed in the tooltip
+    @Override
+    public void appendTooltip(ItemStack stack, @Nullable World world, List<Text> tooltip, TooltipContext context) {
+        super.appendTooltip(stack, world, tooltip, context);
+        // add the value to the tooltip list. the instance should be fetched the same way
+        tooltip.add(new LiteralText("Counter: " + getData(stack).getCounter()));
+    }
+}
+```
