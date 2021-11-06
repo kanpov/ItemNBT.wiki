@@ -1,5 +1,7 @@
 # About
 
+**WARNING**: This wiki has been written for the 2.x versions of the library. The 3.x rewrite is underway, meaning that most knowledge here will soon be outdated.
+
 Welcome to the ItemNBT wiki!\
 Here you can find full tutorials, documentation and resources for this library.
 
