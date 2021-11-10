@@ -52,3 +52,6 @@ dependencies { // the configurator for library dependencies
 ### Next
 
 Now, rebuild your Gradle project and you're good to go! The library is now ready for usage.
+
+The next logical step is to familiarize yourself with the serialization systems in the library. Go
+ [here](https://github.com/RedGrapefruit09/ItemNBT/wiki/Serialization) to do that.
