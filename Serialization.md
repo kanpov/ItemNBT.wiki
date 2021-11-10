@@ -102,3 +102,8 @@ public class TestMod implements ModInitializer {
     }
 }
 ```
+
+### Specification-serialization
+
+A `Specification` is simply a template that will be used for parsing the NBT data for your item.
+
