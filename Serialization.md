@@ -92,4 +92,13 @@ public class CounterItem extends Item {
 }
 ```
 
-**WIP**
+Our last step would be to register our newly created item to the game:
+
+```java
+public class TestMod implements ModInitializer {
+    @Override
+    public void onInitialize() {
+        Registry.register(Registry.ITEM, new Identifier("testmod", "test_item"), new CounterItem(new Item.Settings().group(ItemGroup.MISC)));
+    }
+}
+```
