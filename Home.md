@@ -1,6 +1,5 @@
 # Wiki
 
-This is the wiki for ItemNBT**2**, which **isn't recommended for usage**.
+This is the wiki for ItemNBT3, describing all capabilities of the library.
 
-In most cases, using the new ItemNBT3 is preferred.\
-The wiki for ItemNBT3 is underway and can be found [here](https://karpovanton729.gitbook.io/itemnbt).
+Click [here](https://github.com/RedGrapefruit09/ItemNBT/wiki/Installation) to begin your journey!
