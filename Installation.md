@@ -11,10 +11,10 @@ To indicate what exact version of the library we're using as a constant, we'll a
 Go to your `gradle.properties` at the root directory of your mod and add this at the end of the file:
 
 ```properties
-itemnbt_version=3.0-beta.1
+itemnbt_version=3.0
 ```
 
-The latest release available is `3.0-beta.1`.
+The latest release available is `3.0`.
 
 #### Maven repository
 
