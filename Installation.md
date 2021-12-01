@@ -6,15 +6,34 @@ This page describes how you can install and use ItemNBT3 in your mod.
 
 #### Property
 
-To indicate what exact version of the library we're using as a constant, we'll add it as a _property_.
+To indicate what exact version of the library we're using as a constant, we'll add it as a _property_ in the `gradle.properties` file:
 
-Go to your `gradle.properties` at the root directory of your mod and add this at the end of the file:
+For 1.18 mods:
+
+```properties
+itemnbt_version=3.1
+```
+
+For 1.17 mods:
 
 ```properties
 itemnbt_version=3.0
 ```
 
-The latest release available is `3.0`.
+Minecraft version policy:
+
+- Legacy Minecraft versions from 1.17 are **supported**
+- Features from the newest Minecraft versions are **not backported**
+- Legacy versions are maintained for a period of 6 months after the next version is released
+
+Maintenance status:
+
+| Version | Maintained | Developed | End-of-life date |
+|-|-|-|-|
+| 3.1+ | Yes | Yes | Not set |
+| 3.0 | Yes | No | 2021-06-01 |
+| 2.x | No | No | 2021-11-01 |
+| 1.x | No | No | 2021-08-01 |
 
 #### Maven repository
 
