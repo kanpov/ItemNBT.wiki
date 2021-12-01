@@ -31,7 +31,7 @@ Maintenance status:
 | Version | Maintained | Developed | End-of-life date |
 |-|-|-|-|
 | 3.1+ | Yes | Yes | Not set |
-| 3.0 | Yes | No | 2021-06-01 |
+| 3.0 | Yes | No | 2022-06-01 |
 | 2.x | No | No | 2021-11-01 |
 | 1.x | No | No | 2021-08-01 |
 
