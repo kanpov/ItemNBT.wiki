@@ -8,10 +8,10 @@ This page describes how you can install and use ItemNBT3 in your mod.
 
 To indicate what exact version of the library we're using as a constant, we'll add it as a _property_ in the `gradle.properties` file:
 
-For 1.18 mods:
+For 1.18.1 mods:
 
 ```properties
-itemnbt_version=3.1
+itemnbt_version=3.2
 ```
 
 For 1.17 mods:
