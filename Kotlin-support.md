@@ -13,6 +13,8 @@ so you won't need to worry about dealing with infinite `TypeSerializer?`, `Speci
 
 There are tons of extensions and utilities in the `kotlinx.itemnbt3` package that'll make your experience with ItemNBT3/Kotlin much easier.
 
+The Kotlin extensions were introduced in 3.3 and **don't work in older versions!**
+
 ### `CustomData`
 
 There is a `KCustomData` abstract class that stores the NBT category from constructor and overrides `getNbtCategory`, returning it.
@@ -167,4 +169,29 @@ dataCompound["key"] = "value"
 // these extensions work for all types, so the infinite amount of casting and `getInt` & `putInt` methods are no longer necessary
 ```
 
-There's 
+`clear` is an `NbtCompound` extension method that removes all entries from the compound.\
+This is a highly **destructive** action, be careful!
+
+```kotlin
+myNbtCompound.clear()
+```
+
+`getOrCreateSubNbt` is another `NbtCompound` extension that helps work with sub-compounds:
+
+```kotlin
+val subNbt = nbt.getOrCreateSubNbt("MySubCompound")
+```
+
+There are also two `make` functions (inspired by `net.minecraft.util.Util.make`, but slightly tweaked for Kotlin) that aren't directly related to this library,\
+but are still there if you really need them:
+
+```kotlin
+// Create a value with a lambda expression
+val MY_HEAVILY_COMPUTED_INTEGER = make { 3 * 3 }
+// Pass in the initial value and perform a computation on it
+val MY_OVERCOMPLICATED_MAP = make(mutableMapOf()) { map ->
+    map["a"] = "b"
+    map["c"] = "d"
+    map["e"] = "f"
+}
+```
