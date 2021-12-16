@@ -20,20 +20,7 @@ For 1.17 mods:
 itemnbt_version=3.0
 ```
 
-Minecraft version policy:
-
-- Legacy Minecraft versions from 1.17 are **supported**
-- Features from the newest Minecraft versions are **not backported**
-- Legacy versions are maintained for a period of 6 months after the next version is released
-
-Maintenance status:
-
-| Version | Maintained | Developed | End-of-life date |
-|-|-|-|-|
-| 3.1+ | Yes | Yes | Not set |
-| 3.0 | Yes | No | 2022-06-01 |
-| 2.x | No | No | 2021-11-01 |
-| 1.x | No | No | 2021-08-01 |
+ItemNBT on legacy Minecraft versions **doesn't have parity** with the latest release.
 
 #### Maven repository
 
