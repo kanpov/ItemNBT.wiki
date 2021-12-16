@@ -54,6 +54,7 @@ dependencies { // the configurator for library dependencies
     include "com.redgrapefruit.itemnbt:itemnbt:${project.itemnbt_version}" // let Loom bundle it inside our mod
     // IMPORTANT: ItemNBT 3.3 and higher requires Fabric Language Kotlin to be installed!
     modImplementation "net.fabricmc:fabric-language-kotlin:1.7.0+kotlin.1.6.0"
+    include "net.fabricmc:fabric-language-kotlin:1.7.0+kotlin.1.6.0"
 }
 ```
 
