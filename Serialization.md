@@ -107,7 +107,7 @@ public class TestMod implements ModInitializer {
 
 A `Specification` is simply a template that will be used for parsing the NBT data for your item. We'll have to create it first.
 
-There are two ways of making a `Specification`: builder and reflection.\
+There are two ways of making a `Specification`: builder and reflection.
 
 With a builder, the code looks like this:
 
@@ -131,7 +131,7 @@ public class CounterSpecification {
     public static final Specification COUNTER_SPECIFICATION = Specification.create(CounterSpecification.class);
 ```
 
-There's a lot more features in the reflection features, for a deep dive, look at [this article](https://github.com/RedGrapefruit09/ItemNBT/wiki/Advanced). For now, leave it as-is.
+There's a lot more possibilities with the library's reflection features, for a deep dive, look at [this article](https://github.com/RedGrapefruit09/ItemNBT/wiki/Advanced). For now, leave it as-is.
 
 Now, we're going to use the `DataClient`'s second `use` method to use our `Specification` to operate a `DataCompound` with our data.\
 It's less convenient, which we're going to solve with third method, but still works A-OK.
