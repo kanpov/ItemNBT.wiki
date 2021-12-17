@@ -11,7 +11,7 @@ To indicate what exact version of the library we're using as a constant, we'll a
 For 1.18.1 mods:
 
 ```properties
-itemnbt_version=3.3
+itemnbt_version=3.2
 ```
 
 For 1.17 mods:
@@ -52,9 +52,6 @@ To do so, go to your `build.gradle` and add this right below your `repositories`
 dependencies { // the configurator for library dependencies
     modImplementation "com.redgrapefruit.itemnbt:itemnbt:${project.itemnbt_version}" // include as dependency
     include "com.redgrapefruit.itemnbt:itemnbt:${project.itemnbt_version}" // let Loom bundle it inside our mod
-    // IMPORTANT: ItemNBT 3.3 and higher requires Fabric Language Kotlin to be installed!
-    modImplementation "net.fabricmc:fabric-language-kotlin:1.7.0+kotlin.1.6.0"
-    include "net.fabricmc:fabric-language-kotlin:1.7.0+kotlin.1.6.0"
 }
 ```
 
