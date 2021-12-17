@@ -11,9 +11,23 @@ so you won't need to worry about dealing with infinite `TypeSerializer?`, `Speci
 
 ## Extensions
 
-There are tons of extensions and utilities in the `kotlinx.itemnbt3` package that'll make your experience with ItemNBT3/Kotlin much easier.
+There are several Kotlin extensions in the [ItemNBT-Kotlin](https://github.com/RedGrapefruit09/ItemNBT-Kotlin) library.\
+These have to be **separately installed** in order to work!
 
-The Kotlin extensions were introduced in 3.3 and **don't work in older versions!**
+Put this into your `gradle.properties`:
+```properties
+itemnbt_kotlin_version=1.0
+```
+
+Put this into your `build.gradle`'s `dependencies` block:
+```groovy
+// Depend on the extensions and include them inside your mod, like the primary library
+modImplementation "com.redgrapefruit.itemnbt:itemnbt-kotlin:${project.itemnbt_kotlin_version}"
+include "com.redgrapefruit.itemnbt:itemnbt-kotlin:${project.itemnbt_kotlin_version}"
+```
+
+[Fabric Language Kotlin](https://github.com/FabricMC/fabric-language-kotlin) also has to be installed!
+It is needed for any Kotlin project, and the extensions, too, depend on it.
 
 ### `CustomData`
 
