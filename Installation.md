@@ -16,6 +16,7 @@ Depending on what Minecraft version you're modding, the version of ItemNBT may d
 
 | Minecraft | ItemNBT |
 |-|-|
+| 1.18.2 | 3.3 |
 | 1.18.1 | 3.2 |
 | 1.18 | 3.1 |
 | 1.17 | 3.0 |
