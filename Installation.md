@@ -16,6 +16,7 @@ Depending on what Minecraft version you're modding, the version of ItemNBT may d
 
 | Minecraft | ItemNBT |
 |-|-|
+| 1.19 | 3.4 |
 | 1.18.2 | 3.3 |
 | 1.18.1 | 3.2 |
 | 1.18 | 3.1 |
@@ -35,7 +36,7 @@ Go to your `gradle.build` buildscript and add this:
 ```groovy
 repositories { // the configurator for repositories
     maven { // define a new repository
-        url = "https://redgrapefruit09.github.io/maven" // define the url
+        url = "https://kanpov.github.io/maven" // define the url
         content { // this block configures what exactly we can use from the repository
             includeGroup "com.redgrapefruit.itemnbt" // only require the library and nothing else
         }
